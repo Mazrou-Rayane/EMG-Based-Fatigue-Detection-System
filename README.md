@@ -118,4 +118,3 @@ The report recommends collecting more diverse participant data and testing gener
 - **Supervisor:** Dr. Akli Isma
 - **Academic year:** 2025/2026
 
-Exact dependency versions and runnable installation commands are not included in the report.
